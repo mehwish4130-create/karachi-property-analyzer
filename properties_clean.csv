@@ -1,0 +1,10 @@
+dataset,place,type,size,month,price_pkr,price_1y_ago_pkr,price_2y_ago_pkr,monthly_rent_pkr,as_of,source,notes,price_lakh
+property,Bahria Town Karachi,plot,5 Marla,2026-06-01,3041000,2986000.0,,,2026-06,Zameen Index (Bahria Town Karachi 5 Marla plot; Jun 2026 vs Jun 2025),rent blank: plots earn no rent,30.41
+property,Bahria Town Karachi,plot,1 Kanal,2026-06-01,9689000,8933000.0,,,2026-06,Zameen Index (Bahria Town Karachi 1 Kanal plot; Jun 2026 vs Jun 2025),rent blank: plots earn no rent,96.89
+property,Bahria Town Karachi,flat,5 Marla,2026-02-01,6878000,7425000.0,7635000.0,,2026-02,Zameen Index (Bahria Town Karachi 5 Marla flat),rent estimated by tool; flat prices fell in nominal terms,68.78
+property,Bahria Town Karachi,flat,7 Marla,2026-03-01,8179000,8569000.0,9698000.0,,2026-03,Zameen Index (Bahria Town Karachi 7 Marla flat),rent estimated by tool; flat prices fell in nominal terms,81.79
+property,DHA City Karachi,plot,5 Marla,2026-05-01,3489000,3060000.0,,,2026-05,Zameen Index (DHA City Karachi 5 Marla plot; May 2026 vs May 2025),rent blank: plots earn no rent,34.89
+property,DHA City Karachi,plot,10 Marla,2026-05-01,6403000,5621000.0,,,2026-05,Zameen Index (DHA City Karachi 10 Marla plot; May 2026 vs May 2025),rent blank: plots earn no rent,64.03
+property,DHA City Karachi,house,10 Marla,2026-04-01,15900000,,,,2026-04,Zameen Index (DHA City Karachi 10 Marla house),index flat for 12+ months so growth unknown; rent estimated by tool,159.0
+property,Naya Nazimabad,house,5 Marla,2026-04-01,37300000,30300000.0,,127500.0,2026-04,Zameen Index (Apr 2026 vs Apr 2025) and median of 4 Zameen rent listings for 120 sq yd houses (Rs 1.10-1.50 lakh),rent is a real listing median,373.0
+property,Naya Nazimabad,plot,7 Marla,2026-02-01,33800000,23200000.0,,,2026-02,Zameen Index (Naya Nazimabad 7 Marla plot; Feb 2026 vs Feb 2025),rent blank: plots earn no rent; very large 1y jump,338.0
